@@ -8,6 +8,9 @@ extern drivetrain Drivetrain;
 extern motor_group MotorGroup5;
 extern motor Motor7;
 extern motor Motor8;
+extern motor Motor9;
+extern motor Motor10;
+extern pneumatics wings; 
 
 /**
  * Used to initialize code/tasks/devices added using tools in VEXcode Pro.
